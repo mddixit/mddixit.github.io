@@ -87,7 +87,7 @@ These are optional fields in each project. The SLUGBOT entry uses all of them, s
 
 A video that's listed but not uploaded yet stays hidden on the live site, so nothing looks broken in the meantime.
 
-To turn a poster PDF into an image for the preview, open it and export or screenshot it as a JPG about 2000–2500 px wide.
+To turn a poster PDF into an image for the preview, open it and export or screenshot it as a JPG about 2000-2500 px wide.
 
 ## Preview before publishing (optional)
 
@@ -101,7 +101,7 @@ Double-click `index.html` to open it in your browser. Everything works locally, 
 1. Create a public repository named exactly **`mddixit.github.io`**.
 2. Click **uploading an existing file** and drag in everything from this folder, **including the `images` folder**. Then click **Commit changes**.
 3. Go to **Settings → Pages**, set Source to *Deploy from a branch*, Branch to `main` / `(root)`, and click **Save**.
-4. Visit https://mddixit.github.io after 1–2 minutes.
+4. Visit https://mddixit.github.io after 1-2 minutes.
 
 **Already published the first version?** Upload the new files the same way. GitHub replaces files with the same name (`index.html`) and adds the new ones (`project.html`, `projects.js`, `images/`). If an old `assets` folder is still in your repo, you can delete it.
 

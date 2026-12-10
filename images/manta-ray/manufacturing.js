@@ -183,7 +183,7 @@ window.PROJECT_DATA["manta-ray"].manufacturing = [
     "op": "3D Print",
     "desc": "Print electronic box body using PLA",
     "equip": "FDM 3D Printer Ultimaker S5",
-    "notes": "Layer height 0.2 mm; Infill 30–40%"
+    "notes": "Layer height 0.2 mm; Infill 30-40%"
    },
    {
     "op": "Support Removal",

@@ -28,11 +28,13 @@ window.PROJECTS = [
     featured: true,                       // shows as the big card on the homepage
     role: "Research Assistant · Co-author",
     org: "Biohybrid & Organic Robotics Group (BORG), Carnegie Mellon University",
-    dates: "Aug 2025 – Present",
+    dates: "Aug 2025 - Present",
     team: "Advisor: Dr. Victoria Webster-Wood · 11 co-authors across CMU, Case Western, Lincoln & Oxford",
     summary: "A soft robotic model of the feeding apparatus of the sea slug <em>Aplysia</em>, redesigned to match the animal's anatomy more closely so it can reproduce swallowing more faithfully.",
-    cover: "images/slugbot/brain-conference.jpg",
-    coverPosition: "30% 40%",             // which part of the cover photo to keep when cropped
+    cover: "images/slugbot/aplysia-vs-slugbot.png",   // Aplysia feeding apparatus vs. SLUGBOT V2 (poster Fig. 1)
+    coverPosition: "50% 50%",
+    thumb: "images/slugbot/brain-conference.jpg",     // image on the homepage card
+    thumbPosition: "30% 40%",
     overview: [
       "The sea slug <em>Aplysia californica</em> is a well-studied model in neuroscience: its simple, accessible nervous system has allowed detailed study of its muscles and neural circuits. Its feeding apparatus, the <strong>buccal mass</strong>, is a model for adaptable control and multifunctional grasping.",
       "The first <strong>Slug-Like Uniaxial Grasping roBOT (SLUGBOT)</strong> mimicked the animal's feeding behavior qualitatively, but its shape wasn't biologically accurate, which left a large <strong>sim-to-real gap</strong>. <strong>SLUGBOT V2</strong> is smaller, uses actuators that better match <em>Aplysia</em>'s anatomy, and has a redesigned I2 grasper-protractor muscle.",
@@ -54,11 +56,6 @@ window.PROJECTS = [
       "Prototyped and experimentally evaluated designs, contributing to submissions to <strong>IEEE/RSJ IROS</strong> and <strong>IEEE ICRA</strong>.",
       "Co-authored and presented the SLUGBOT V2 poster at the <strong>Midwest Robotics Workshop</strong> and the <strong>2026 NIH BRAIN Initiative Conference</strong>."
     ],
-    results: [
-      { value: "6 → 30.5 mm", label: "grasper translation, V1 → V2" },
-      { value: "15° → 35°", label: "grasper rotation, V1 → V2" },
-      { value: "2", label: "conference posters in 2026" }
-    ],
     skills: ["Soft pneumatic actuators", "McKibben & pouch actuators", "Bio-inspired design", "Neuromechanical modeling", "Closed-loop control", "Sensor integration", "Custom PCB design", "Computer vision", "Research communication"],
     tools: ["OpenCV"],                    // ✏️ add the other tools you used
     learnings: [
@@ -66,10 +63,6 @@ window.PROJECTS = [
       "Fabricating and tuning soft pneumatic actuators so they behave like biological muscle.",
       "Measuring biological accuracy by comparing robot kinematics against published animal data.",
       "Presenting interdisciplinary work to both robotics and neuroscience audiences."
-    ],
-    videos: [
-      { src: "images/slugbot/slugbot-v2-video.mp4", poster: "images/slugbot/slugbot-v2-video-thumb.jpg",
-        caption: "SLUGBOT V2 video: V1 vs. V2 anatomy, the actuators, and the neural controller driving swallowing (shown at 15× speed)." }
     ],
     posters: [
       { title: "SLUGBOT V2: An Aplysia-Inspired Robotic Grasper With Improved Anatomical Accuracy",
@@ -101,9 +94,9 @@ window.PROJECTS = [
     color: "blue",
     role: "Technical Lead",
     org: "Mechanical Engineering Capstone, Purdue University",
-    dates: "Jan – May 2025",
+    dates: "Jan - May 2025",
     team: "Kagan Sears, Grace Olden, Maitreyi Dixit, Somya Jain, Carissa Lukac, Daniel Chen",
-    summary: "A manta ray–inspired underwater robot with soft silicone fin actuators, a sealed body and electronics box, and phone-app control, built for quiet, low-impact ocean observation.",
+    summary: "A manta ray-inspired underwater robot with soft silicone fin actuators, a sealed body and electronics box, and phone-app control, built for quiet, low-impact ocean observation.",
     thumb: "images/manta-ray/render.jpg",          // image on the homepage card
     cover: "images/manta-ray/showcase-team.jpg",  // big image at the top of the project page
     coverPosition: "50% 62%",
@@ -138,11 +131,11 @@ window.PROJECTS = [
       "Created the <strong>main assembly drawing</strong> (with its parts list) and the drawing for the <strong>3D-printable hydraulic gear pump</strong>.",
       "Designed <strong>molds in CAD</strong> for casting the silicone actuators.",
       "Fabricated a <strong>PCB with an embedded microcontroller</strong> and integrated the onboard electronics.",
-      "Validated pressure resistance, structural integrity, movement and electronics protection with <strong>component-level tests</strong>, followed by <strong>10–12 m pool trials</strong>."
+      "Validated pressure resistance, structural integrity, movement and electronics protection with <strong>component-level tests</strong>, followed by <strong>10-12 m pool trials</strong>."
     ],
     results: [
       { value: "20 m", label: "waterproofing target" },
-      { value: "10–12 m", label: "pool trial depth" },
+      { value: "10-12 m", label: "pool trial depth" },
       { value: "10", label: "engineering drawings" },
       { value: "64", label: "manufacturing operations planned" }
     ],
@@ -221,7 +214,7 @@ window.PROJECTS = [
     color: "sun",
     role: "Founder & Project Lead",
     org: "Fictional Projects of Purdue (student organization)",
-    dates: "Sep 2022 – Jan 2024",
+    dates: "Sep 2022 - Jan 2024",
     team: "Student team",
     summary: "An autonomous turret that detects and follows people in real time using computer vision and Arduino-based control, reaching ~80% targeting accuracy.",
     cover: "",
@@ -260,7 +253,7 @@ window.PROJECTS = [
     color: "violet",
     role: "Undergraduate Research Assistant",
     org: "Chortos Laboratory, Purdue University",
-    dates: "Jun 2023 – May 2024",
+    dates: "Jun 2023 - May 2024",
     team: "PI: Dr. Alex Chortos · Graduate mentor: Michael Sotzing · with Akash Darbha & Caroline Bodnar",
     summary: "A high-throughput corrosion test rig for measuring how well hemp-derived poly(cannabinoid) coatings protect the copper traces in transient electronics, benchmarked against PCL.",
     thumb: "images/biopolymer-coatings/milled-fixture-in-chamber.jpg",
@@ -287,7 +280,7 @@ window.PROJECTS = [
           { title: "Stronger trays", text: "Resin-printed trays bent and cracked when clamped. Thicker trays closed the gaps with the glass and held up during testing." },
           { title: "Milled PCB fixture", text: "Replaced the trays and washers with a milled copper-PCB board and soldered wires, removing the parts that bent or broke." },
           { title: "Reliable contacts", text: "Tried silver paste, solder, ring crimps and anisotropic conductive film (ACF). The silver epoxy method gave the most control and the easiest troubleshooting." },
-          { title: "Checking accuracy", text: "Validated the readout against 10–220 Ω resistors. Percent error fell as resistance increased." }
+          { title: "Checking accuracy", text: "Validated the readout against 10-220 Ω resistors. Percent error fell as resistance increased." }
         ] }
     ],
     contributions: [
@@ -310,7 +303,7 @@ window.PROJECTS = [
       "Reliable electrical contact is often the hardest part of a measurement setup.",
       "Validate your instruments against known references before trusting the data.",
       "Small effects need enough signal: a ~2% water-absorption change was close to the limit of the scale, so bigger, heavier samples were needed.",
-      "Report early results honestly. Promising data (pCBD delayed corrosion) came with open questions (2–4 of every 6 samples disconnected)."
+      "Report early results honestly. Promising data (pCBD delayed corrosion) came with open questions (2-4 of every 6 samples disconnected)."
     ],
     videos: [],
     docs: {
@@ -353,7 +346,7 @@ window.PROJECTS = [
       { group: "Results", src: "images/biopolymer-coatings/result-old-method.jpg", caption: "Resistance over time, PCL vs. pCBD (original method)", fit: "contain" },
       { group: "Results", src: "images/biopolymer-coatings/corroded-pcl-vs-pcbd.jpg", caption: "Corroded samples: PCL (left) and pCBD (right)", fit: "contain" },
       { group: "Results", src: "images/biopolymer-coatings/result-antioxidants.jpg", caption: "PCL with antioxidant additives (improved method)", fit: "contain" },
-      { group: "Results", src: "images/biopolymer-coatings/result-water-absorption.jpg", caption: "PCL water absorption: change in mass over 24–96 h", fit: "contain" },
+      { group: "Results", src: "images/biopolymer-coatings/result-water-absorption.jpg", caption: "PCL water absorption: change in mass over 24-96 h", fit: "contain" },
       { group: "Results", src: "images/biopolymer-coatings/result-error-testing.jpg", caption: "Readout error vs. reference resistance", fit: "contain" },
       { group: "Test setup & iterations", src: "images/biopolymer-coatings/milled-fixture-in-chamber.jpg", caption: "Milled PCB fixture with coated samples" },
       { group: "Test setup & iterations", src: "images/biopolymer-coatings/multiplexer-board.jpg", caption: "24-channel multiplexer circuit board" },
@@ -382,7 +375,7 @@ window.PROJECTS = [
     color: "coral",
     role: "Consultant",
     org: "CMU Corporate Startup Lab × MSA Safety",
-    dates: "Jan – May 2026",
+    dates: "Jan - May 2026",
     team: "Student consulting team",
     summary: "A consulting project with MSA Safety's product team on connected gas-detection hardware: what it can do, what it's worth to customers, and what's slowing adoption.",
     cover: "",
@@ -541,7 +534,7 @@ window.PROJECTS = [
     color: "blue",                        // teal | blue | sun | coral | violet
     role: "Your role",
     org: "Course / lab / company",
-    dates: "Jan – May 2026",
+    dates: "Jan - May 2026",
     team: "Team of 4",                    // (optional)
     summary: "One or two sentences shown on the homepage card.",
     cover: "images/my-new-project/cover.jpg",   // main photo (optional)

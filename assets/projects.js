@@ -28,7 +28,7 @@ window.PROJECTS = [
     featured: true,                       // shows as the big card on the homepage
     role: "Research Assistant · Co-author",
     org: "Biohybrid & Organic Robotics Group (BORG), Carnegie Mellon University",
-    dates: "Aug 2025 – Present",
+    dates: "Aug 2025 - Present",
     team: "Advisor: Dr. Victoria Webster-Wood · 11 co-authors across CMU, Case Western, Lincoln & Oxford",
     summary: "A soft robotic model of the feeding apparatus of the sea slug <em>Aplysia</em>, redesigned to match the animal's anatomy more closely so it can reproduce swallowing more faithfully.",
     cover: "images/slugbot/brain-conference.jpg",
@@ -102,7 +102,7 @@ window.PROJECTS = [
     color: "blue",
     role: "Technical Lead",
     org: "Senior Design Capstone, Purdue University",
-    dates: "Jan – May 2025",
+    dates: "Jan - May 2025",
     team: "Student capstone team",
     summary: "A silicone manta ray robot designed for 50 m operating depth, with molded soft fins, a custom PCB, and electronics protected for underwater use.",
     cover: "",
@@ -115,11 +115,11 @@ window.PROJECTS = [
       "Designed <strong>molds in CAD</strong> for casting the silicone body.",
       "Fabricated a <strong>PCB with an embedded microcontroller</strong> and integrated the onboard electronics.",
       "Planned and ran <strong>component-level tests</strong> for pressure resistance, structural integrity, movement and electronics protection.",
-      "Validated the full system in <strong>10–12 m pool trials</strong>."
+      "Validated the full system in <strong>10-12 m pool trials</strong>."
     ],
     results: [
       { value: "50 m", label: "design operating depth" },
-      { value: "10–12 m", label: "pool trial depth" }
+      { value: "10-12 m", label: "pool trial depth" }
     ],
     skills: ["Silicone molding & casting", "Mold design", "PCB fabrication", "Embedded systems", "Waterproofing & sealing", "Test planning", "Technical leadership"],
     tools: [],                            // add the CAD/PCB tools you used
@@ -144,7 +144,7 @@ window.PROJECTS = [
     color: "sun",
     role: "Founder & Project Lead",
     org: "Fictional Projects of Purdue (student organization)",
-    dates: "Sep 2022 – Jan 2024",
+    dates: "Sep 2022 - Jan 2024",
     team: "Student team",
     summary: "An autonomous turret that detects and follows people in real time using computer vision and Arduino-based control, reaching ~80% targeting accuracy.",
     cover: "",
@@ -183,7 +183,7 @@ window.PROJECTS = [
     color: "violet",
     role: "Undergraduate Research Assistant",
     org: "Chortos Laboratory, Purdue University",
-    dates: "Jun 2023 – May 2024",
+    dates: "Jun 2023 - May 2024",
     team: "Advisor: Dr. Alex Chortos",
     summary: "Arduino-based test rigs and custom apparatus for studying how antioxidant-polymer-coated metals degrade, which raised the lab's testing throughput about 15×.",
     cover: "",
@@ -221,7 +221,7 @@ window.PROJECTS = [
     color: "coral",
     role: "Consultant",
     org: "CMU Corporate Startup Lab × MSA Safety",
-    dates: "Jan – May 2026",
+    dates: "Jan - May 2026",
     team: "Student consulting team",
     summary: "A consulting project with MSA Safety's product team on connected gas-detection hardware: what it can do, what it's worth to customers, and what's slowing adoption.",
     cover: "",
@@ -261,7 +261,7 @@ window.PROJECTS = [
     color: "blue",                        // teal | blue | sun | coral | violet
     role: "Your role",
     org: "Course / lab / company",
-    dates: "Jan – May 2026",
+    dates: "Jan - May 2026",
     team: "Team of 4",                    // (optional)
     summary: "One or two sentences shown on the homepage card.",
     cover: "images/my-new-project/cover.jpg",   // main photo (optional)
