@@ -103,6 +103,11 @@ header.nav {
 .hero .lede mark {
   background: linear-gradient(transparent 55%, var(--sun) 55%); color: inherit; padding: 0 2px;
 }
+/* Duller yellow highlight in dark mode */
+:root[data-theme="dark"] .hero .lede mark { --sun: #8C7536; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero .lede mark { --sun: #8C7536; }
+}
 .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 500;
