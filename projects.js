@@ -102,6 +102,7 @@ window.PROJECTS = [
     team: "Kagan Sears, Grace Olden, Maitreyi Dixit, Somya Jain, Carissa Lukac, Daniel Chen",
     summary: "A manta ray-inspired underwater robot with soft silicone fin actuators, a sealed body and electronics box, and phone-app control, built for quiet, low-impact ocean observation.",
     thumb: "images/manta-ray/render.jpg",          // image on the homepage card
+    thumbPosition: "50% 8%",                       // keep the top of the robot (camera dome) in view
     cover: "images/manta-ray/showcase-team.jpg",  // big image at the top of the project page
     coverPosition: "50% 62%",
     overview: [
