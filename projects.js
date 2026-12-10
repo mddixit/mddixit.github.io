@@ -58,6 +58,10 @@ window.PROJECTS = [
     ],
     skills: ["Soft pneumatic actuators", "McKibben & pouch actuators", "Bio-inspired design", "Neuromechanical modeling", "Closed-loop control", "Sensor integration", "Custom PCB design", "Computer vision", "Research communication"],
     tools: ["OpenCV"],                    // ✏️ add the other tools you used
+    evaluation: [
+      "We compared SLUGBOT V2's swallowing kinematics with published <em>Aplysia</em> data and with V1. The robot reproduced <em>Aplysia</em>-like ingestion of a tube standing in for seaweed, and grasper translation grew from 6 mm in V1 to 30.5 mm in V2, while rotation grew from 15° to 35°.",
+      "V2 captured the animal's translation using puppeted position control, but it still under-rotates compared with <em>Aplysia</em>. The next steps are making the control and sensing system fully autonomous and adding grasper shape change to better match the animal's biomechanics."
+    ],
     learnings: [
       "Why a robot's physical shape matters as much as its controller for closing the sim-to-real gap.",
       "Fabricating and tuning soft pneumatic actuators so they behave like biological muscle.",
@@ -141,6 +145,10 @@ window.PROJECTS = [
     ],
     skills: ["Silicone casting & mold design", "Waterproof enclosure design", "Engineering drawings & GD&T", "Design for manufacturing", "FEA & CFD", "PCB fabrication", "Embedded systems", "Technical leadership"],
     tools: ["ANSYS", "Arduino", "Ultimaker S5 (FDM)", "Laser cutter", "Dragon Skin 10 silicone"],   // ✏️ add or remove
+    evaluation: [
+      "AquaMorph met most of its design requirements and swam at close to the 0.25 m/s target speed.",
+      "Making the whole outer body fully waterproof proved difficult. Instead, we sealed the electronics inside a separate box that stayed completely waterproof, so the outer shell no longer had to be perfectly sealed."
+    ],
     learnings: [
       "Designing for waterproofing from day one: gaskets, sealed actuator caps and epoxy coatings can't be tacked on at the end.",
       "Testing each component before full underwater trials saves both time and hardware.",
@@ -233,6 +241,9 @@ window.PROJECTS = [
     ],
     skills: ["Computer vision", "Real-time control", "Sensor integration", "Circuit design", "Leadership", "Building an organization"],
     tools: ["Arduino"],
+    evaluation: [
+      "The finished turret detected and followed people in real time with about 80% targeting accuracy."
+    ],
     learnings: [
       "Closing the loop between perception and actuation, and the speed-vs-accuracy tradeoffs that come with it.",
       "Debugging systems where hardware and software problems look the same.",
@@ -298,6 +309,10 @@ window.PROJECTS = [
     ],
     skills: ["Corrosion testing (ASTM B809)", "Test method development", "Fixture design", "Arduino data acquisition", "Multiplexed circuits", "Spin coating", "Materials characterization", "Research communication", "Team leadership"],
     tools: ["Arduino", "SolidWorks", "Resin 3D printing", "Spin coater", "Flower of Sulfur chamber"],
+    evaluation: [
+      "In the Flower of Sulfur test, pCBD coatings held off corrosion about 75% longer than the PCL benchmark. The improved setup measured 24 samples at once instead of 1, raising testing throughput about 15×.",
+      "The results were promising but preliminary. Between 2 and 4 of every 6 samples disconnected during testing, and the ~2% water-absorption change was close to the limit of the scale, so the next steps were more reliable contacts and larger samples."
+    ],
     learnings: [
       "Building a test method is iterative. Each fixture change (the fan, the trays, the PCB, the contacts) fixed a failure in the version before it.",
       "Reliable electrical contact is often the hardest part of a measurement setup.",
@@ -341,26 +356,6 @@ window.PROJECTS = [
         image: "images/biopolymer-coatings/biopolymer-coatings-poster.jpg",
         pdf: "images/biopolymer-coatings/biopolymer-coatings-poster.pdf" }
     ],
-    images: [
-      { group: "Results", src: "images/biopolymer-coatings/result-improved-method.jpg", caption: "Resistance over time, PCL vs. pCBD (improved method)", fit: "contain" },
-      { group: "Results", src: "images/biopolymer-coatings/result-old-method.jpg", caption: "Resistance over time, PCL vs. pCBD (original method)", fit: "contain" },
-      { group: "Results", src: "images/biopolymer-coatings/corroded-pcl-vs-pcbd.jpg", caption: "Corroded samples: PCL (left) and pCBD (right)", fit: "contain" },
-      { group: "Results", src: "images/biopolymer-coatings/result-antioxidants.jpg", caption: "PCL with antioxidant additives (improved method)", fit: "contain" },
-      { group: "Results", src: "images/biopolymer-coatings/result-water-absorption.jpg", caption: "PCL water absorption: change in mass over 24-96 h", fit: "contain" },
-      { group: "Results", src: "images/biopolymer-coatings/result-error-testing.jpg", caption: "Readout error vs. reference resistance", fit: "contain" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/milled-fixture-in-chamber.jpg", caption: "Milled PCB fixture with coated samples" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/multiplexer-board.jpg", caption: "24-channel multiplexer circuit board" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/fos-chamber-arduino.jpg", caption: "Flower of Sulfur chamber with Arduino readout" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/chamber-fan.jpg", caption: "Fan added to circulate sulfur vapor" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/tray-solidworks.jpg", caption: "Redesigned tray in SolidWorks", fit: "contain" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/resin-tray.jpg", caption: "Thicker resin-printed tray" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/milled-fixture-back.jpg", caption: "Back of the milled fixture with soldered wires" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/acf-bonding.jpg", caption: "Troubleshooting ACF contacts with thermocompression bonding" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/error-testing-resistors.jpg", caption: "Error testing with reference resistors" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/silver-epoxy-samples.jpg", caption: "Samples wired with the silver epoxy method" },
-      { group: "Test setup & iterations", src: "images/biopolymer-coatings/water-absorption-test.jpg", caption: "Water absorption test (based on ASTM D570)" },
-      { group: "At the Design Expo", src: "images/biopolymer-coatings/design-expo.jpg", caption: "Presenting the poster with Akash Darbha" }
-    ],
     links: [
       { label: "Poster (PDF)", url: "images/biopolymer-coatings/biopolymer-coatings-poster.pdf" },
       { label: "Slides (PDF)", url: "images/biopolymer-coatings/pcbd-coating-slides.pdf" }
@@ -394,6 +389,10 @@ window.PROJECTS = [
     ],
     skills: ["Customer research", "Product strategy", "Technical evaluation", "Stakeholder communication", "Business recommendations"],
     tools: [],
+    evaluation: [
+      "The main barrier to adoption was the audience, not the product. MSA was marketing its connected devices to existing customers who were used to its standard hardware and had neither the need nor the infrastructure for connected features.",
+      "We identified new target audiences better suited to connected gas detection, and recommended a subscription-based payment model, similar to what some UK companies such as Dräger offer, to lower the barrier for those new customers."
+    ],
     learnings: [
       "Adoption depends on much more than technical capability: workflow, cost and trust matter just as much.",
       "Translating engineering detail into recommendations a product team can act on.",
@@ -439,6 +438,10 @@ window.PROJECTS = [
     ],
     skills: ["Soft pneumatic actuators", "Silicone casting", "Mold design", "3D printing (FDM & SLA)", "Bio-inspired design", "Technical writing"],
     tools: ["Ecoflex 00-30", "SolidWorks", "Prusa MK4S", "SLA printing"],
+    evaluation: [
+      "In simulation, the lift and drag coefficients of our target cross-section came out close to published flying-snake data. We could not complete physical wind-tunnel tests, so we evaluated the shape change by comparing the robot's initial and final cross-sections with the snake's morphology using a percent-difference comparison.",
+      "We judged each actuator on whether it produced the target rib shape and how repeatably we could fabricate it. The silicone pre-curved actuator was the most reliable and repeatable, though slow to make. The pouch actuators drove the ribs well but varied in quality, and the 3D-printed TPU actuator never sealed airtight, so we dropped it."
+    ],
     learnings: [
       "Why fabrication repeatability matters as much as the design when you build soft actuators.",
       "How even small changes in shape can noticeably change aerodynamic performance.",
@@ -504,17 +507,14 @@ window.PROJECTS = [
     ],
     skills: ["ROS 2", "MoveIt 2 motion planning", "Gazebo simulation", "ros2_control", "Grasp tuning", "CAD for simulation", "Systems integration", "Team software engineering"],
     tools: ["ROS 2 Jazzy", "Gazebo Harmonic", "MoveIt 2", "ros2_control", "UR5", "Robotiq 2F-85", "RViz", "WSL2"],
+    evaluation: [
+      "We tested MedShelf in nine end-to-end trials against two targets set at the start: at least 70% success and under 60 s per pick. The system identified every requested bin and delivered 9 of 9 to the tray, well above the success target.",
+      "Motion planning succeeded on the first try in 8 of 9 runs, and the mean pick time of 50.6 s came in under the 60 s target. These results come from simulation with a fixed camera and color-based detection, so testing on real hardware would be the next step."
+    ],
     learnings: [
       "Splitting a robot system into nodes so perception, planning and control can be built and tested separately.",
       "Tuning a grasp for reliability. Our 6.23 cm grasp offset came from the simulated gripper's DynamicJoint mechanism, not the planner.",
       "Setting measurable targets (≥70% success, under 60 s per pick) and then testing against them with nine trials."
-    ],
-    images: [
-      { group: "System in action", src: "images/medshelf/gazebo-workcell.jpg", caption: "The Gazebo workcell: UR5 arm, 3×3 bin shelf and table" },
-      { group: "System in action", src: "images/medshelf/perception-bin-detection.jpg", caption: "Perception node labeling each shelf slot by color and supply type" },
-      { group: "System in action", src: "images/medshelf/moveit-rviz-planning.jpg", caption: "MoveIt 2 planning the arm's path in RViz" },
-      { group: "System in action", src: "images/medshelf/bin-delivered-to-tray.jpg", caption: "A requested bin pulled off the shelf and staged on the table" },
-      { group: "Results", src: "images/medshelf/trial-results.jpg", caption: "Terminal output from the 9-trial test run", fit: "contain" }
     ],
     links: [
       { label: "Code on GitHub", url: "https://github.com/sofia-loya/MedShelf" },

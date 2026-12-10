@@ -1040,6 +1040,11 @@ window.PROJECT_ART = {
               <h2>My contributions</h2>
               <ul class="checks" style="${cvar}">${list(p.contributions).map(t => `<li>${t}</li>`).join('')}</ul>
             </section>
+            ${list(p.evaluation).length ? `
+            <section class="p-sec reveal">
+              <h2>Evaluation</h2>
+              ${list(p.evaluation).map(t => `<p>${t}</p>`).join('')}
+            </section>` : ''}
             <section class="p-sec reveal">
               <h2>What I learned</h2>
               <ol class="learn">${list(p.learnings).map(t => `<li>${t}</li>`).join('')}</ol>
